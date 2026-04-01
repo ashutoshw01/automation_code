@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testjava.EquipmentPageTest"/>
+      <class name="testjava.NewsHomePageTest"/>
+      <class name="testjava.LoginPageTest"/>
+      <class name="testjava.TrainingPageTest"/>
+      <class name="testjava.ChatbotPageTest"/>
+      <class name="testjava.JobSearchPageTest"/>
+      <class name="testjava.UploadCVPageTest"/>
+      <class name="testjava.SocialPageTest"/>
+      <class name="testjava.JobsByCategoryPageTest"/>
+      <class name="testjava.LatestOilPriceLinkPageTest"/>
+      <class name="testjava.EventsPageTest"/>
+      <class name="testjava.RegressionTestRun"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-29T15:08:24 IST" name="Default suite" finished-at="2025-05-29T15:10:23 IST" duration-ms="118561">
+    <groups>
+    </groups>
+    <test started-at="2025-05-29T15:08:24 IST" name="Default test" finished-at="2025-05-29T15:10:23 IST" duration-ms="118561">
+      <class name="testjava.RegressionTestRun">
+        <test-method is-config="true" signature="initializationWebEnv()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:24 IST" name="initializationWebEnv" finished-at="2025-05-29T15:08:35 IST" duration-ms="10864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializationWebEnv -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:35 IST" name="initializePageObjects" finished-at="2025-05-29T15:08:35 IST" duration-ms="384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="verifylogin()[pri:1, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:35 IST" name="verifylogin" finished-at="2025-05-29T15:08:41 IST" duration-ms="6006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifylogin -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:41 IST" name="initializePageObjects" finished-at="2025-05-29T15:08:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="verifyjobshome()[pri:2, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:41 IST" name="verifyjobshome" finished-at="2025-05-29T15:08:52 IST" duration-ms="10440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyjobshome -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:52 IST" name="initializePageObjects" finished-at="2025-05-29T15:08:52 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="category()[pri:3, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:52 IST" name="category" finished-at="2025-05-29T15:08:57 IST" duration-ms="5143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- category -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:57 IST" name="initializePageObjects" finished-at="2025-05-29T15:08:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="OpenNewsHome()[pri:4, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:08:57 IST" name="OpenNewsHome" finished-at="2025-05-29T15:09:22 IST" duration-ms="25268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenNewsHome -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:22 IST" name="initializePageObjects" finished-at="2025-05-29T15:09:22 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="oilpricelink()[pri:5, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:22 IST" name="oilpricelink" finished-at="2025-05-29T15:09:30 IST" duration-ms="8098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- oilpricelink -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:30 IST" name="initializePageObjects" finished-at="2025-05-29T15:09:30 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="navigateToEventsHome()[pri:6, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:30 IST" name="navigateToEventsHome" finished-at="2025-05-29T15:09:32 IST" duration-ms="1727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToEventsHome -->
+        <test-method signature="viewEvent()[pri:7, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:32 IST" name="viewEvent" finished-at="2025-05-29T15:09:39 IST" duration-ms="7319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewEvent -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:32 IST" name="initializePageObjects" finished-at="2025-05-29T15:09:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:39 IST" name="initializePageObjects" finished-at="2025-05-29T15:09:39 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="training()[pri:8, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:39 IST" name="training" finished-at="2025-05-29T15:09:57 IST" duration-ms="17505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- training -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:57 IST" name="initializePageObjects" finished-at="2025-05-29T15:09:57 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="equip()[pri:9, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:09:57 IST" name="equip" finished-at="2025-05-29T15:10:07 IST" duration-ms="9677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- equip -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:07 IST" name="initializePageObjects" finished-at="2025-05-29T15:10:07 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="checkSocial()[pri:10, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:07 IST" name="checkSocial" finished-at="2025-05-29T15:10:12 IST" duration-ms="4928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkSocial -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:12 IST" name="initializePageObjects" finished-at="2025-05-29T15:10:12 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method signature="rigzoneAIopenee()[pri:11, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:12 IST" name="rigzoneAIopenee" finished-at="2025-05-29T15:10:17 IST" duration-ms="5190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- rigzoneAIopenee -->
+        <test-method signature="sendquestion()[pri:12, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:17 IST" name="sendquestion" finished-at="2025-05-29T15:10:22 IST" duration-ms="5442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendquestion -->
+        <test-method is-config="true" signature="initializePageObjects()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:17 IST" name="initializePageObjects" finished-at="2025-05-29T15:10:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializePageObjects -->
+        <test-method is-config="true" signature="teardownBrowser()[pri:0, instance:testjava.RegressionTestRun@76b1e9b8]" started-at="2025-05-29T15:10:22 IST" name="teardownBrowser" finished-at="2025-05-29T15:10:23 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardownBrowser -->
+      </class> <!-- testjava.RegressionTestRun -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
